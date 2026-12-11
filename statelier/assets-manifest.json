@@ -1,0 +1,116 @@
+{
+  "app": "Statelier",
+  "baseUrl": "https://heypran.github.io/apps/statelier/",
+  "assets": [
+    {
+      "file": "assets/brand-mark.svg",
+      "bytes": 577,
+      "sha256": "2bd6ffd6fa2a2f3b623ac40cf472a461e3bfbf6d48582aca2a8ae19ab84bc3ce"
+    },
+    {
+      "file": "assets/icon-1024.png",
+      "bytes": 106609,
+      "sha256": "45bdcfbe85b06c1ebe740e0265c6656e61f8ec126bf6cee6026a7d1fb1f91e1a"
+    },
+    {
+      "file": "assets/subscription-options.png",
+      "bytes": 254690,
+      "sha256": "f1fdbf24ebf5aedf8b885af601dbae683d37780e0e6c6679fbaf46352dd03e4f"
+    },
+    {
+      "file": "screenshots/ar-SA/01-overview.png",
+      "bytes": 377822,
+      "sha256": "549a3d4afa7f3893eb30e3f5e710906088948c1f88b49daf8e8760daf2bbed32"
+    },
+    {
+      "file": "screenshots/ar-SA/02-history.png",
+      "bytes": 314614,
+      "sha256": "8badbb2d2f5822882b30347affe848625f930cf8ea7067de8673c9a6020f4366"
+    },
+    {
+      "file": "screenshots/ar-SA/03-widgets.png",
+      "bytes": 341143,
+      "sha256": "106a0258b9abb42cea3ebae1a4b0df53587fb0c6bc6096a2ffdc722e25baf08f"
+    },
+    {
+      "file": "screenshots/en-US/01-overview.png",
+      "bytes": 389123,
+      "sha256": "b8fd813381403e93e5221de5f0aad355a238bbc07e7424099f3b8ac7272ef5ef"
+    },
+    {
+      "file": "screenshots/en-US/02-memory.png",
+      "bytes": 254743,
+      "sha256": "46e4058ebe5c997f2a78a960374f9939fb0ff1c40abdb9f748bfdff18ad7d00c"
+    },
+    {
+      "file": "screenshots/en-US/03-battery.png",
+      "bytes": 397371,
+      "sha256": "953dd3dda88a6b47f255204b90bcddda53feaaa5fb4b52b84d8658bb412c1a5c"
+    },
+    {
+      "file": "screenshots/en-US/04-history.png",
+      "bytes": 340760,
+      "sha256": "d510dfbc54364c7489bc45bb9582c9268e465b8278328ed39a879aff3c950bdb"
+    },
+    {
+      "file": "screenshots/en-US/05-widgets.png",
+      "bytes": 382567,
+      "sha256": "e17916ab7f2d5b1987cbfc0321b7ebb48a860f346d41d392930bc293ddd17208"
+    },
+    {
+      "file": "screenshots/en-US/06-dark.png",
+      "bytes": 411524,
+      "sha256": "d9b949c53765141382995ea25cebb203d9f7ba5cbb32e5393a7bd0c270b74988"
+    },
+    {
+      "file": "screenshots/es-ES/01-overview.png",
+      "bytes": 409246,
+      "sha256": "bb038bda4072e51da3c37800ebd54cfab43a198ff65f99d799b9149820046417"
+    },
+    {
+      "file": "screenshots/es-ES/02-history.png",
+      "bytes": 372781,
+      "sha256": "969f15a910a30f5c43449c6fee84cd9e128bdd78c0e28f2d38e4c780d7d3efc7"
+    },
+    {
+      "file": "screenshots/es-ES/03-widgets.png",
+      "bytes": 378528,
+      "sha256": "e984b0a49954d888dc4db30674acc895c5fb6b3d05f7fae0ffefd56387b49be0"
+    },
+    {
+      "file": "previews/Statelier-overview-poster.png",
+      "bytes": 394357,
+      "sha256": "2a11363e29ae6647866f84bda4da258c0ff7407906b5424354fa89fc78fef916"
+    },
+    {
+      "file": "previews/Statelier-overview.mp4",
+      "bytes": 814100,
+      "sha256": "783c1fb50ee1c93c417febc7096326469788edd528db1c3de040a5930b1cb21f"
+    },
+    {
+      "file": "previews/Statelier-widgets-and-privacy-poster.png",
+      "bytes": 387777,
+      "sha256": "b66e930d5c3e25c8c4dd2f1b02dfc912b48ace550e356eeafbc654474205c47b"
+    },
+    {
+      "file": "previews/Statelier-widgets-and-privacy.mp4",
+      "bytes": 669333,
+      "sha256": "4b9745b7f8efbc8e040c4a39bb3d3ad7512bb6b1b1c0863b39ac57cc2c9fd67a"
+    },
+    {
+      "file": "listing/ar-SA.json",
+      "bytes": 4004,
+      "sha256": "7fd69b9314a45cbe581e00960f760532ec8757843531b5ad0a6e1cee47766cba"
+    },
+    {
+      "file": "listing/en-US.json",
+      "bytes": 3290,
+      "sha256": "9caad673520850a8d5051d0ddd65ee8c4da3f701ebbc612ef8ebd4147860cecc"
+    },
+    {
+      "file": "listing/es-ES.json",
+      "bytes": 3088,
+      "sha256": "16a13e18fdcb59734ca9b42d3baaf21b6ab391b422e2eceb1a7ecd0d8d96ddb3"
+    }
+  ]
+}

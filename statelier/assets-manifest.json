@@ -19,61 +19,121 @@
     },
     {
       "file": "screenshots/ar-SA/01-overview.png",
-      "bytes": 377822,
-      "sha256": "549a3d4afa7f3893eb30e3f5e710906088948c1f88b49daf8e8760daf2bbed32"
+      "bytes": 377817,
+      "sha256": "db82e0d747237e9641197a7b5263e4f4ebdba275e1de8502871e872c552fcbbb"
     },
     {
-      "file": "screenshots/ar-SA/02-history.png",
-      "bytes": 314614,
-      "sha256": "8badbb2d2f5822882b30347affe848625f930cf8ea7067de8673c9a6020f4366"
+      "file": "screenshots/ar-SA/02-memory.png",
+      "bytes": 385992,
+      "sha256": "f02fe65cc05aaf717c314d6d60fcc4dbd13921efcc00906776e46c51c90b33d8"
     },
     {
-      "file": "screenshots/ar-SA/03-widgets.png",
+      "file": "screenshots/ar-SA/03-storage.png",
+      "bytes": 344586,
+      "sha256": "1be9a50bce74d112bd4e2e0195a6151a2c56049178cb38a4430180fc5bae22bf"
+    },
+    {
+      "file": "screenshots/ar-SA/04-thermal.png",
+      "bytes": 344660,
+      "sha256": "b2a4b18753e52e33a55d0cccadd98235dd7eaadad52adcbbd889c15dd069d4be"
+    },
+    {
+      "file": "screenshots/ar-SA/05-alerts.png",
+      "bytes": 301678,
+      "sha256": "1882992392b44133f3bca70eafb10c3104a335a957f67987bf41de4d7dc47b68"
+    },
+    {
+      "file": "screenshots/ar-SA/06-battery.png",
+      "bytes": 421287,
+      "sha256": "91c49a560fb6530f2afd294b75f99cbe10a0593d8d35cde6755aaa127d3a2d85"
+    },
+    {
+      "file": "screenshots/ar-SA/07-history.png",
+      "bytes": 314732,
+      "sha256": "1c1e03dd764fca67f7c8cc4fc78ec2538aee7e2d31f84ff643ec7e61833c42e7"
+    },
+    {
+      "file": "screenshots/ar-SA/08-widgets.png",
       "bytes": 341143,
       "sha256": "106a0258b9abb42cea3ebae1a4b0df53587fb0c6bc6096a2ffdc722e25baf08f"
     },
     {
       "file": "screenshots/en-US/01-overview.png",
-      "bytes": 389123,
-      "sha256": "b8fd813381403e93e5221de5f0aad355a238bbc07e7424099f3b8ac7272ef5ef"
+      "bytes": 389116,
+      "sha256": "395970f68d57db449dcbd9d9775beedcec20cfac70a45ef74a908493a104eccf"
     },
     {
       "file": "screenshots/en-US/02-memory.png",
-      "bytes": 254743,
-      "sha256": "46e4058ebe5c997f2a78a960374f9939fb0ff1c40abdb9f748bfdff18ad7d00c"
+      "bytes": 417344,
+      "sha256": "34418048dfb8e23737e5812754e2eed04d205c7b8880e42d3fe5915ce74b60a5"
     },
     {
-      "file": "screenshots/en-US/03-battery.png",
-      "bytes": 397371,
-      "sha256": "953dd3dda88a6b47f255204b90bcddda53feaaa5fb4b52b84d8658bb412c1a5c"
+      "file": "screenshots/en-US/03-storage.png",
+      "bytes": 386293,
+      "sha256": "eb7985dae9070668bcbce405cbe330eafc86f2d95e1aa4664400432c487df6b9"
     },
     {
-      "file": "screenshots/en-US/04-history.png",
-      "bytes": 340760,
-      "sha256": "d510dfbc54364c7489bc45bb9582c9268e465b8278328ed39a879aff3c950bdb"
+      "file": "screenshots/en-US/04-thermal.png",
+      "bytes": 381740,
+      "sha256": "cd5362b14409b7d6cdea5d4e4d35bbd8fde7e83061e41c038a9bd12ffb6da2d2"
     },
     {
-      "file": "screenshots/en-US/05-widgets.png",
+      "file": "screenshots/en-US/05-alerts.png",
+      "bytes": 340010,
+      "sha256": "887d8da96e195394232e12b53f767d324a29bb113db8fccd164a1e519574dafe"
+    },
+    {
+      "file": "screenshots/en-US/06-battery.png",
+      "bytes": 485605,
+      "sha256": "658f457c43330edaada108994edc5c82c9e3f1b4ee3edb11f8b798e3c6505d32"
+    },
+    {
+      "file": "screenshots/en-US/07-history.png",
+      "bytes": 341969,
+      "sha256": "b082ed105956aa622c3d69e509b87cf7d33ff6c87f8cf745dccc8a2dd190c1e1"
+    },
+    {
+      "file": "screenshots/en-US/08-widgets.png",
       "bytes": 382567,
       "sha256": "e17916ab7f2d5b1987cbfc0321b7ebb48a860f346d41d392930bc293ddd17208"
     },
     {
-      "file": "screenshots/en-US/06-dark.png",
-      "bytes": 411524,
-      "sha256": "d9b949c53765141382995ea25cebb203d9f7ba5cbb32e5393a7bd0c270b74988"
-    },
-    {
       "file": "screenshots/es-ES/01-overview.png",
-      "bytes": 409246,
-      "sha256": "bb038bda4072e51da3c37800ebd54cfab43a198ff65f99d799b9149820046417"
+      "bytes": 409223,
+      "sha256": "38143ef903ef66173f4ea7d880b126302f3d84386fed4a009ec1322ce74789c3"
     },
     {
-      "file": "screenshots/es-ES/02-history.png",
-      "bytes": 372781,
-      "sha256": "969f15a910a30f5c43449c6fee84cd9e128bdd78c0e28f2d38e4c780d7d3efc7"
+      "file": "screenshots/es-ES/02-memory.png",
+      "bytes": 440147,
+      "sha256": "1718b8d8f5b74f80b48c16c1a5102d78346a9225daa684d1c1fdd665ff82c0db"
     },
     {
-      "file": "screenshots/es-ES/03-widgets.png",
+      "file": "screenshots/es-ES/03-storage.png",
+      "bytes": 420732,
+      "sha256": "7119eea116c892aeec33e84fb8f9cf3cc5411b9020e5523cf8e129b60956172b"
+    },
+    {
+      "file": "screenshots/es-ES/04-thermal.png",
+      "bytes": 385097,
+      "sha256": "e669cc1237609b11cf3f3e023799172aa3e379a1f7628f5001bdd6dbb3d179b9"
+    },
+    {
+      "file": "screenshots/es-ES/05-alerts.png",
+      "bytes": 381325,
+      "sha256": "4306184d4d302d2a5f3e2549cc4c3cead13915af1cd39921e0e26f9ae54062ca"
+    },
+    {
+      "file": "screenshots/es-ES/06-battery.png",
+      "bytes": 524093,
+      "sha256": "170bda562577da783c898be252ae095288c375f5fdd331eda5aaf6034cdef41f"
+    },
+    {
+      "file": "screenshots/es-ES/07-history.png",
+      "bytes": 373325,
+      "sha256": "541c199cf361f0fba83020b3388c3c288a02abb88e315b75f393894a527de24a"
+    },
+    {
+      "file": "screenshots/es-ES/08-widgets.png",
       "bytes": 378528,
       "sha256": "e984b0a49954d888dc4db30674acc895c5fb6b3d05f7fae0ffefd56387b49be0"
     },
@@ -99,18 +159,18 @@
     },
     {
       "file": "listing/ar-SA.json",
-      "bytes": 4004,
-      "sha256": "7fd69b9314a45cbe581e00960f760532ec8757843531b5ad0a6e1cee47766cba"
+      "bytes": 6096,
+      "sha256": "bc6d87b8573f2a6efd467db91b9f8ecdadf664d3a1432c045497a2d2dd1d5c61"
     },
     {
       "file": "listing/en-US.json",
-      "bytes": 3290,
-      "sha256": "9caad673520850a8d5051d0ddd65ee8c4da3f701ebbc612ef8ebd4147860cecc"
+      "bytes": 4838,
+      "sha256": "3308e0f32cab31e284178db78b1e7cead91c1efbbe04b72d4ff26e62783d1d21"
     },
     {
       "file": "listing/es-ES.json",
-      "bytes": 3088,
-      "sha256": "16a13e18fdcb59734ca9b42d3baaf21b6ab391b422e2eceb1a7ecd0d8d96ddb3"
+      "bytes": 4567,
+      "sha256": "329d62f90c5502031d1f9ac291dbb2a547061bd52753dfda98fbc6ad99cf1350"
     }
   ]
 }

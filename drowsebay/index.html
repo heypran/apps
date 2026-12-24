@@ -1,1 +1,68 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Drowsebay is a cozy iPhone sound mixer with gentle animated cat scenes. Find support, plan details and privacy information."><title>Drowsebay — A little room for quiet</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="./">Drowsebay</a><nav aria-label="Main"><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></header><main><section class="hero"><div><p class="eyebrow">A cozy corner on your iPhone</p><h1>A little room<br>for quiet.</h1><p class="muted">Layer rain, waves and gentle noise. Set a timer, settle into an animated cat scene, and make a moment your own.</p><a class="button" href="support.html">Find a little help</a><p class="muted">Preparing for the App Store. Requires iOS 17 or later.</p></div><img src="cozy-cat.jpg" alt="A sleeping cat in a warm room by the sea"></section><section class="details"><h2>Sounds that feel like home.</h2><p>Browse Rain, Nature, Noise and Cozy sounds. Combine up to four layers, adjust each volume, and save a familiar mix. The audio is bundled in the app for offline listening.</p><h2>Unwind with a sleepy companion.</h2><p>Watch subtle breathing, occasional ear twitches and gentle tail-tip movement. Still mode and iOS Reduce Motion let you keep the scene quiet. The visual session and sound mix have separate controls.</p><div class="note"><strong>Choose what fits your day.</strong><p>Free includes six sounds and two hours of listening per local calendar day. Plus unlocks all 32 sounds, every Unwind scene and unlimited listening. Monthly and yearly subscriptions renew automatically until cancelled. Prices are shown by Apple before you subscribe. Mixing, sleep timers and saved mixes are included in both plans.</p></div></section></main><footer>Drowsebay · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="apple-itunes-app" content="app-id=6844459748">
+  <title>Drowsebay — Sleep sounds, white noise &amp; a cozy cat for iPhone</title>
+  <meta name="description" content="Mix rain, white noise and ocean waves on iPhone. Wind down with a sleepy cat and a gentle fade-out timer. Listen offline without ads.">
+  <meta property="og:image" content="https://heypran.github.io/apps/drowsebay/cozy-cat.jpg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">Drowsebay</a>
+  <nav aria-label="Main"><a href="#plans">Plans</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Sleep sounds for iPhone</p>
+      <h1>Fall asleep with a cozy cat.</h1>
+      <p>Mix rain with soft brown noise. Set a timer, curl up with your little companion and let the sound fade as you drift off.</p>
+      <a class="button" href="https://apps.apple.com/app/id6844459748">Download on the App Store <span aria-hidden="true">↗</span></a>
+      <p class="fine">Free to download · iOS 17 or later<br>Works offline. No ads or account required.</p>
+    </div>
+    <img src="cozy-cat.jpg" width="1536" height="1024" alt="A cat asleep by the window in a lamplit room overlooking the sea">
+  </section>
+  <section class="tour" aria-label="Inside Drowsebay">
+    <figure><figcaption>Start with rain</figcaption><img loading="lazy" src="rainy.png" alt="Rainy Window with a slider to balance gentle rain and brown noise"></figure>
+    <figure><figcaption>Mix up to four sounds</figcaption><img loading="lazy" src="mixer.png" alt="Mixer with individual volume controls and a sleeping companion"></figure>
+    <figure><figcaption>Fade out gently</figcaption><img loading="lazy" src="bedside.png" alt="Bedside mode showing a 30-minute sleep timer with Plus"></figure>
+  </section>
+  <p class="fine center">Some sounds, longer sessions and interactive cat features require Plus.</p>
+  <section class="companion">
+    <div><h2>Meet your bedtime companion</h2>
+      <p>Give your cat a name and a spot on your screen. With Plus, your cat can roam, stretch and chase a toy mouse. Tap the cat here for a preview.</p></div>
+    <button id="cat" type="button" aria-label="Preview the cat stretching"><img src="stretch-0.png" alt=""><span>Tap to stretch</span></button>
+  </section>
+  <section id="plans" class="note">
+    <h2>Choose how you listen</h2>
+    <p><strong>Free</strong> includes six sounds and 15 minutes of listening each day, resetting at local midnight. Mix sounds, save routines, use widgets and set a sleep timer.</p>
+    <p><strong>Plus</strong> unlocks all 40 sounds, unlimited listening, every visual scene and the interactive cat. Monthly and yearly subscriptions renew automatically unless cancelled. Apple shows your local price before you subscribe.</p>
+    <a class="button" href="https://apps.apple.com/app/id6844459748">Download on the App Store <span aria-hidden="true">↗</span></a>
+  </section>
+</main>
+<footer>Drowsebay · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></footer>
+<script>
+  const cat = document.querySelector('#cat');
+  const frames = Array.from({length: 6}, (_, i) => {
+    const frame = new Image();
+    frame.src = 'stretch-' + i + '.png';
+    return frame;
+  });
+  cat.addEventListener('click', async () => {
+    if (cat.disabled) return;
+    cat.disabled = true;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    for (const i of reduced ? [3] : [1,2,3,4,5,4,3,2,1]) {
+      cat.querySelector('img').src = frames[i].src;
+      await new Promise(resolve => setTimeout(resolve, reduced ? 1300 : 160));
+    }
+    cat.querySelector('img').src = frames[0].src;
+    cat.disabled = false;
+  });
+</script>
+</body>
+</html>
